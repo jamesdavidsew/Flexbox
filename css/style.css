@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+a { 
+    text-decoration: none;
+    font-size: large;
+    font-family: 'family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap';
+    font-weight: 700;
+    color: aliceblue;
+}
+
+body { background-color: aqua;
+    flex-wrap: wrap;
+}
+
+#nav { 
+    background-color: blue;
+    height: 80px;
+    width: auto;
+    font-size: large;
+    font-family: 'family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap';
+    font-weight: 700;
+    font-weight: 700;
+    color: aliceblue;
+}
+
+.container {
+    width: 1100px;
+    margin: 0  auto;
+}
+#nav .container { 
+    display: flex;
+   justify-content: space-between;
+   align-items: center; 
+   height: 100%;
+}  
+ 
+#nav  ul { 
+    display: flex;
+    list-style-type: none;
+   
+}  
+
+#nav ul li {
+    display: inline-block;
+     margin-left: 30px;
+}
+
+#hero { 
+    height: 500px;
+    width: auto;
+    background-color: rgb(6, 84, 129);
+}
+
+#hero .container {
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    font-family: 'family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap';
+    font-weight: 700;
+    font-weight: 700;
+    color: aliceblue;
+}
+
+#below{ 
+    height: 200px;
+    width: auto;
+    
+}
+
+#below .container {
+    display: flex;
+     margin-top: 100px;
+     height: 150px;
+     justify-content: center;
+     color: aliceblue;
+     flex: 1;
+     max-width: 1100px;
+     justify-content: space-between;
+     border-radius: 50px;
+    
+    
+     
+     
+     
+     
+}
+
+#below .first {
+    border-radius: 20px;
+    background-color: blue;
+    margin-right: 40px;
+    align-content: center;
+    padding-left: 20px;
+    
+}
+
+#below .second {
+    border-radius: 20px;
+    background-color: blue;
+    margin-right: 40px;
+    align-content: center;
+    padding-left: 20px;
+
+}
+
+#below .third {
+    border-radius: 20px;
+    background-color: blue;
+    margin-right: 40px;
+    align-content: center;
+    padding-left: 20px;
+}
+#below h2 {
+    margin-bottom: 20px;
+}
